@@ -62,7 +62,7 @@ LHTranslation	|	http://lhtranslation.com	|	Ok	|	Some chapters are not available 
 Lhscans | http://lhscans.com | Ok | -
 Luscious	|	https://luscious.net	|	-	|	-
 Madokami	|	https://manga.madokami.al	|	-	|	-
-Manga-Lib_PL	|	http://www.manga-lib.pl/index.php	|	Not working	|	-
+~Manga-Lib_PL~	|	~http://www.manga-lib.pl/index.php~	|	Removed	|	-
 Manga-Tr	|	http://manga-tr.com	|	-	|	-
 MangaAe	|	https://www.manga.ae	|	- |	-
 ~MangaAr~	|	~http://manga-ar.net~	|	Removed	|	-
