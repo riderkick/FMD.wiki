@@ -23,10 +23,10 @@ Doujin-Moe	|	http://www.doujin-moe.us	|	-	|	-
 Dynasty-Scans	|	http://dynasty-scans.com	|	-	|	-
 E-Hentai	|	https://e-hentai.org 	|	-	|	-
 EatManga	|	http://eatmanga.me	|	Not working	|	-
-EGScans	|	http://read.egscans.com	|	-	|	-
-ESMangaHere	|	http://es.mangahere.co	|	-	|	-
+EGScans	|	http://read.egscans.com	|	Ok	|	-
+~ESMangaHere~	|	~http://es.mangahere.co~	|	Removed	|	-
 ExHentai	|	http://exhentai.org  	|	-	|	-
-ExtremeMangas	|	http://www.extrememangas.com	|	-	|	-
+~ExtremeMangas~	|	~http://www.extrememangas.com~	|	Removed	|	-
 EyeOnManga	|	http://www.eyeonmanga.com	|	404	|	-
 FallenAngelsScans	|	http://manga.fascans.com	|	-	|	-
 FreeAdultComix	|	http://freeadultcomix.com	|	-	|	-
@@ -45,18 +45,18 @@ HentaiRead	|	http://hentairead.com	|	-	|	-
 HeyManga	|	https://www.heymanga.me	|	Not working	|	-
 HitomiLa	|	https://hitomi.la	|	-	|	-
 HoshinoFansub	|	http://manga.animefrontline.com	|	-	|	-
-I-Komik	|	http://www.i-komik.com	|	-	|	not working? 522 err
+~I-Komik~	|	~http://www.i-komik.com~	|	Removed	|	-
 ~imanhua~	|	~http://www.imanhua.com~	|	Removed	|	-
 Jaiminisbox	|	https://jaiminisbox.com	|	Ok	|	-
-Japan-Shin	|	http://www.japan-shin.com	|	Not working	|	-
+~Japan-Shin~	|	~http://www.japan-shin.com~	|	Removed	|	-
 Japscan	|	http://www.japscan.com	|	-	|	-
 KireiCake	|	https://reader.kireicake.com	|	-	|	-
 KirishimaFansub | http://lector.kirishimafansub.com | Ok | -
 KissManga	|	http://kissmanga.com 	|	-	|	-
-KivManga	|	http://www.kivmanga.com	|	Not working	|	-
+~KivManga~	|	~http://www.kivmanga.com~	|	Removed	|	-
 Komikid	|	http://www.komikid.com	|	-	|	-
 KuManga	|	http://www.kumanga.com	|	-	|	-
-Lecture-En-Ligne	|	http://www.lecture-en-ligne.com	|	-	|	-
+~Lecture-En-Ligne~	|	~http://www.lecture-en-ligne.com~	|	Removed	|	-
 LeoManga	|	http://leomanga.com	|	-	|	-
 LHTranslation	|	http://lhtranslation.com	|	Ok	|	Some chapters are not available for online reading
 Lhscans | http://lhscans.com | Ok | -
@@ -123,7 +123,7 @@ MangaWindow | https://mangawindow.net | Ok | Incredible number of duplicates
 MangaZuki	|	https://mangazuki.co	|	Ok	|	-
 MangaZukiRaws  |  https://raws.mangazuki.co  | Ok |  -
 ~MasterPieceScans~	|	~http://reader.manga2me.net~	|	Removed	|	-
-MeinManga	|	http://www.meinmanga.com/	|	Not working	|	-
+~MeinManga~	|	~http://www.meinmanga.com~	|	Removed	|	-
 MenudoFansub	|	http://www.menu-fansub.com	|	Not working	|	-
 MintMangaRU	|	http://mintmanga.com	|	-	|	-
 MyMangaMe	|	http://mymanga.me	|	Not working	|	-
@@ -140,7 +140,7 @@ NineMangaIT	|	http://it.ninemanga.com	|	-	|	-
 NineMangaRU	|	http://ru.ninemanga.com	|	-	|	-
 OneManga	|	http://www.onemanga2.com	|	Not working	|	-
 OneTimeScans	|	http://otscans.com	|	-	|	-
-OurManga	|	http://www.ourmanga.com	|	Not working	|	Missing in mangalist.ini
+~OurManga~	|	~http://www.ourmanga.com~	|	Removed	|	-
 PecintaKomik	|	http://www.pecintakomik.com	|	-	|	-
 PervEden	|	http://www.perveden.com	|	-	|	-
 PervEden_IT	|	http://www.perveden.com	|	-	|	-
@@ -158,7 +158,7 @@ ReadComics	|	http://readcomics.tv	|	Not working	|	-
 ReadHentaiManga	|	http://readhentaimanga.com	|	-	|	-
 ReadMangaRU	|	http://readmanga.me	|	-	|	-
 ReadMangaToday	|	https://www.readmng.com	|	-	|	-
-S2Scans	|	http://reader.s2smanga.com	|	-	|	-
+S2Scans	|	http://reader.s2smanga.com	|	Ok	|	-
 SantosScan	|	http://santosfansub.com	|	-	|	-
 ScanManga	|	http://www.scan-manga.com	|	-	|	-
 Seemh	|	http://www.seemh.com	|	-	|	Missing in mangalist.ini<br/>-> http://www.manhuagui.com/
@@ -170,7 +170,7 @@ SenseScans	|	http://reader.sensescans.com	|	-	|	-
 Shogakukan	|	https://shogakukan.tameshiyo.me	|	-	|	Missing in mangalist.ini<br/>It's a store
 Shoujosense	|	http://reader.shoujosense.com	|	-	|	-
 SolitarioNoFansub	|	http://snf.mangaea.net	|	-	|	-
-Starkana	|	http://starkana.jp	|	Not working	|	Missing in mangalist.ini
+~Starkana~	|	~http://starkana.jp~	|	Removed |	-
 Subapics	|	http://subapics.com	|	-	|	-
 SubManga	|	http://submanga.com	|	-	|	-
 SundayWebEvery	|	https://www.sunday-webry.com	|	-	|	-
@@ -178,14 +178,14 @@ Taadd	|	http://www.taadd.com	|	-	|	-
 Tapas	|	https://tapas.io	|	Ok	|	-
 TonarinoYoungJump	|	http://www.tonarinoyj.jp	|	Broken	|	-
 TripleSevenScan	|	http://triplesevenscans.com	|	-	|	-
-Truyen18	|	http://www.truyen18.org	|	Not working	|	Missing in mangalist.ini
+~Truyen18~	|	~http://www.truyen18.org~	|	Removed | -
 TruyenTranhTuan	|	http://truyentranhtuan.com	|	-	|	-
 Tsumino	|	http://www.tsumino.com	|	-	|	-
 Tumangaonline	|	https://www.tumangaonline.com	|	Ok	|	-
 Turkcraft	|	http://turkcraft.com	|	-	|	Missing in mangalist.ini<br/>= http://www.mangaoku.net
 UnionMangas	|	http://unionmangas.net	|	-	|	-
-UnixManga	|	http://unixmanga.co	|	Not working	|	-
-VnSharing	|	http://truyen.vnsharing.net	|	Not working	|	-
+~UnixManga~	|	~http://unixmanga.co~	|	Removed	|	-
+VnSharing	|	http://truyen.vnsharing.net	|	Broken	|	http://truyen.vnsharing.site/
 Webtoons	|	http://www.webtoons.com	|	-	|	-
 WebtoonTr	|	http://webtoontr.com	|	-	|	-
 WhiteoutScans	|	http://reader.whiteoutscans.com	|	Ok	|	-
