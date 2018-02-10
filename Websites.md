@@ -51,6 +51,7 @@ Jaiminisbox	|	https://jaiminisbox.com	|	Ok	|	-
 Japan-Shin	|	http://www.japan-shin.com	|	Not working	|	-
 Japscan	|	http://www.japscan.com	|	-	|	-
 KireiCake	|	https://reader.kireicake.com	|	-	|	-
+KirishimaFansub | http://lector.kirishimafansub.com | Ok | -
 KissManga	|	http://kissmanga.com 	|	-	|	-
 KivManga	|	http://www.kivmanga.com	|	Not working	|	-
 Komikid	|	http://www.komikid.com	|	-	|	-
@@ -116,11 +117,12 @@ MangaTail	|	http://www.mangatail.com	|	-	|	-
 MangaTown	|	http://www.mangatown.com	|	-	|	-
 MangaTraders	|	http://mangatraders.biz	|	Closed	|	-
 MangaTube	|	https://manga-tube.me	|	Ok	|	-
+Mangavy | https://mangavy.com | Ok | -
 MangaWindow | https://mangawindow.net | Ok | Incredible number of duplicates
-MangaWorksFansub	|	http://lector.mangaworksfansub.net	|	Not working	|	-
+~MangaWorksFansub~	|	~http://lector.mangaworksfansub.net~	|	Removed	|	-
 MangaZuki	|	https://mangazuki.co	|	Ok	|	-
 MangaZukiRaws  |  https://raws.mangazuki.co  | Ok |  -
-MasterPieceScans	|	http://reader.manga2me.net	|	Not working	|	-
+~MasterPieceScans~	|	~http://reader.manga2me.net~	|	Removed	|	-
 MeinManga	|	http://www.meinmanga.com/	|	Not working	|	-
 MenudoFansub	|	http://www.menu-fansub.com	|	Not working	|	-
 MintMangaRU	|	http://mintmanga.com	|	-	|	-
@@ -128,6 +130,7 @@ MyMangaMe	|	http://mymanga.me	|	Not working	|	-
 MyReadingManga	|	https://myreadingmanga.info	|	-	|	-
 NeoProjectScan	|	http://npscan.mangaea.net	|	-	|	-
 NewType	|	https://comic.webnewtype.com	|	-	|	-
+NoraNoFansub | https://www.noranofansub.com | Ok | -
 NHentai	|	http://nhentai.net	|	-	|	-
 NineManga	|	http://www.ninemanga.com	|	-	|	-
 NineMangaBR	|	http://br.ninemanga.com	|	-	|	-
@@ -147,7 +150,8 @@ PsychoPlay  |  https://psychoplay.co  |  Ok  |
 Pururin	|	https://www.pururin.us	|	-	|	-
 Puzzmos	|	http://puzzmos.com	|	-	|	-
 Pzykosis666HFansub	|	http://pzykosis666hfansub.com	|	-	|	-
-R15TeamScanlation	|	http://www.r15team.com	|	-	|	-
+~R15TeamScanlation~	|	~http://www.r15team.com~ |	Removed	|	-
+RavensScans | http://ravens-scans.com | Ok | -
 RawSenManga	|	http://raw.senmanga.com	|	-	|	-
 ReadComicOnline	|	http://readcomiconline.to	|	-	|	-
 ReadComics	|	http://readcomics.tv	|	Not working	|	-
@@ -187,5 +191,6 @@ WebtoonTr	|	http://webtoontr.com	|	-	|	-
 WhiteoutScans	|	http://reader.whiteoutscans.com	|	Ok	|	-
 WieManga	|	https://www.wiemanga.com	|	Ok	|	-
 WorldThree | http://www.slide.world-three.org | Ok | -
+YamiTenshiNoFansub | http://lector.ytnofan.com | Ok | -
 YaoiChanRU	|	http://yaoichan.me	|	-	|	-
 YoungAceUp	|	https://web-ace.jp/youngaceup	|	-	|	-
