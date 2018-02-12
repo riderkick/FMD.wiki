@@ -13,6 +13,7 @@ BlogTruyen	|	http://blogtruyen.com	|	-	|	-
 CentralDeMangas	|	http://centraldemangas.com.br	|	-	|	-
 ~Centrum-Mangi_PL~	|	~http://centrum-mangi.pl~	|	Removed	|	-
 ChampionScans	|	http://reader.championscans.com	|	-	|	-
+ChibiManga | http://www.cmreader.info | Ok | -
 Comic-XXX	|	http://comics-xxx.com	|	Not working	|	-
 Comico	|	http://www.comico.jp	|	Ok	|	-
 DangoOnlineNoFansub	|	http://lector.dangolinenofansub.com	|	-	|	-
