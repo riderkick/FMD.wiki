@@ -46,6 +46,7 @@ HentaiRead	|	http://hentairead.com	|	-	|	-
 HeyManga	|	https://www.heymanga.me	|	Not working	|	-
 HitomiLa	|	https://hitomi.la	|	-	|	-
 HoshinoFansub	|	http://manga.animefrontline.com	|	-	|	-
+HotChocolateScans | http://hotchocolatescans.com | Ok | -
 ~I-Komik~	|	~http://www.i-komik.com~	|	Removed	|	-
 ~imanhua~	|	~http://www.imanhua.com~	|	Removed	|	-
 Jaiminisbox	|	https://jaiminisbox.com	|	Ok	|	-
@@ -59,6 +60,7 @@ Komikid	|	http://www.komikid.com	|	-	|	-
 KuManga	|	http://www.kumanga.com	|	-	|	-
 ~Lecture-En-Ligne~	|	~http://www.lecture-en-ligne.com~	|	Removed	|	-
 LeoManga	|	http://leomanga.com	|	-	|	-
+LetItGoScans | http://reader.letitgo.scans.today | Ok | -
 LHTranslation	|	http://lhtranslation.com	|	Ok	|	Some chapters are not available for online reading
 Lhscans | http://lhscans.com | Ok | -
 Luscious	|	https://luscious.net	|	-	|	-
@@ -99,7 +101,7 @@ MangaLife	|	http://mangalife.us	|	-	|	-
 Manganelo | http://manganelo.com | Ok | -
 MangaOku	|	http://www.mangaoku.net	|	-	|	-
 MangaOnlineBR	|	http://mangaonline.com.br	|	-	|	-
-MangaOnlineTo	|	http://mangaonline.to	|	-	|	-> http://mangaon.net
+MangaOnlineTo	|	http://mangaon.net	|	Ok	|	-
 Mangaor	|	http://mangaor.com	|	Not working	|	Missing in mangalist.ini
 MangaPanda	|	http://www.mangapanda.com	|	-	|	-
 MangaPark	|	http://mangapark.me	|	-	|	-
@@ -111,6 +113,7 @@ MangaSaurus	|	http://mangasaurus.com	|	-	|	-
 MangaSee	|	http://mangaseeonline.us	|	-	|	-
 MangaShiro	|	http://mangashiro.net	|	-	|	-
 MangasPROJECT	|	http://mangaproject.xpg.uol.com.br	|  Not working	|	Missing in mangalist.ini
+Manga.sh | https://manga.sh | - | No manga list
 ~MangaSpy~	|	~http://www.mangaspy.com~	|	Removed	|	-> http://www.mangadeep.com
 MangaStream	|	http://mangastream.com	|	-	|	-> https://readms.com
 MangaStreamTo	|	http://www.mangastream.to	|	Not working	|	-
@@ -126,10 +129,12 @@ MangaZukiRaws  |  https://raws.mangazuki.co  | Ok |  -
 ~MasterPieceScans~	|	~http://reader.manga2me.net~	|	Removed	|	-
 ~MeinManga~	|	~http://www.meinmanga.com~	|	Removed	|	-
 MenudoFansub	|	http://www.menu-fansub.com	|	Not working	|	-
+MerakiScans | http://merakiscans.com | Ok | -
 MintMangaRU	|	http://mintmanga.com	|	-	|	-
 MyMangaMe	|	http://mymanga.me	|	Not working	|	-
 MyReadingManga	|	https://myreadingmanga.info	|	-	|	-
 NeoProjectScan	|	http://npscan.mangaea.net	|	-	|	-
+NeuManga | http://neumanga.tv | Ok | -
 NewType	|	https://comic.webnewtype.com	|	-	|	-
 NoraNoFansub | https://www.noranofansub.com | Ok | -
 NHentai	|	http://nhentai.net	|	-	|	-
@@ -148,7 +153,7 @@ PervEden_IT	|	http://www.perveden.com	|	-	|	-
 PornComix	|	http://www.porncomix.info	|	-	|	-
 PowerManga	|	http://read.powermanga.org	|	-	|	-
 PsychoPlay  |  https://psychoplay.co  |  Ok  |
-Pururin	|	https://www.pururin.us	|	-	|	-
+Pururin	|	http://pururin.io	|	Ok	|	Need to update DB
 Puzzmos	|	http://puzzmos.com	|	-	|	-
 Pzykosis666HFansub	|	http://pzykosis666hfansub.com	|	-	|	-
 ~R15TeamScanlation~	|	~http://www.r15team.com~ |	Removed	|	-
@@ -162,10 +167,12 @@ ReadMangaToday	|	https://www.readmng.com	|	-	|	-
 S2Scans	|	http://reader.s2smanga.com	|	Ok	|	-
 SantosScan	|	http://santosfansub.com	|	-	|	-
 ScanManga	|	http://www.scan-manga.com	|	-	|	-
+SeaOtterScans | https://reader.seaotterscans.com | Ok | need to update db
 Seemh	|	http://www.seemh.com	|	-	|	Missing in mangalist.ini<br/>-> http://www.manhuagui.com/
 SeinagiAdultoFansub	|	http://adulto.seinagi.org	|	-	|	-
 SeinagiFansub	|	http://seinagi.org	|	-	|	-
 SekaiManga	|	http://www.sekaimanga.net	|	-	|	-
+SelfMangaRU | http://selfmanga.ru | Ok | -
 SenManga	|	http://www.senmanga.com	|	-	|	-
 SenseScans	|	http://reader.sensescans.com	|	-	|	-
 Shogakukan	|	https://shogakukan.tameshiyo.me	|	-	|	Missing in mangalist.ini<br/>It's a store
