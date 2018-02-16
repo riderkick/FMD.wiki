@@ -41,6 +41,7 @@ HelveticaScans	|	http://helveticascans.com	|	-	|	-
 Hentai2Read	|	http://hentai2read.com	|	-	|	-
 HentaiCafe	|	https://hentai.cafe	|	-	|	-
 HentaiChanRU	|	http://hentai-chan.me/	|	-	|	-
+HentaiHere | https://hentaihere.com | Ok | -
 HentaiFox	|	https://hentaifox.com	|	-	|	-
 HentaiRead	|	http://hentairead.com	|	-	|	-
 HeyManga	|	https://www.heymanga.me	|	Not working	|	-
@@ -113,7 +114,7 @@ MangaSaurus	|	http://mangasaurus.com	|	-	|	-
 MangaSee	|	http://mangaseeonline.us	|	-	|	-
 MangaShiro	|	http://mangashiro.net	|	-	|	-
 MangasPROJECT	|	http://mangaproject.xpg.uol.com.br	|  Not working	|	Missing in mangalist.ini
-Manga.sh | https://manga.sh | - | No manga list
+MangaSh | https://manga.sh | - | No manga list
 ~MangaSpy~	|	~http://www.mangaspy.com~	|	Removed	|	-> http://www.mangadeep.com
 MangaStream	|	http://mangastream.com	|	-	|	-> https://readms.com
 MangaStreamTo	|	http://www.mangastream.to	|	Not working	|	-
@@ -126,6 +127,7 @@ MangaWindow | https://mangawindow.net | Ok | Incredible number of duplicates
 ~MangaWorksFansub~	|	~http://lector.mangaworksfansub.net~	|	Removed	|	-
 MangaZuki	|	https://mangazuki.co	|	Ok	|	-
 MangaZukiRaws  |  https://raws.mangazuki.co  | Ok |  -
+ManhwaCo | https://manhwa.co | Ok | -
 ~MasterPieceScans~	|	~http://reader.manga2me.net~	|	Removed	|	-
 ~MeinManga~	|	~http://www.meinmanga.com~	|	Removed	|	-
 MenudoFansub	|	http://www.menu-fansub.com	|	Not working	|	-
