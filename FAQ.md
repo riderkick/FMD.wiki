@@ -1,6 +1,6 @@
 * #### Cannot download from KissManga
 
-Try to disable **Use Google DCP** option (Options -> Websites -> Options tab)
+Try to disable **Use Google DCP** option (Options -> Websites -> Options tab). _Sometimes enabling when disabled might work._
 
 Also, check if Encryption keys have changed:
 1.    Open kissmanga.com -> Open a manga chapter's first page.
