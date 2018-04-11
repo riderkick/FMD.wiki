@@ -1,206 +1,289 @@
 Module |   URL |   Status  |   Comment
 ---|---|---|---
-8Muses	|	https://www.8muses.com	|	-	|	Missing in mangalist.ini
-AcademyVN	|	http://truyen.academyvn.com	|	-	|	-
-~AnimeA~	|	~http://manga.animea.net~	|	Removed	|	-
-AnimeStory	|	http://www.anime-story.com	|	-	|	-
-AnimExtremist	|	http://www.animextremist.com	|	-	|	-
-AsianHotties	|	http://tits.asianhotties.me	|	Not working	|	Missing in mangalist.ini<br/>To remove
-AtelierDuNoir	|	http://atelierdunoir.org	|	-	|	-
-Authrone	|	http://www.authrone.com	|	-	|	-
-Batoto	|	http://bato.to	|	Ok	|	Domain purchased by MangaWindow
-BlogTruyen	|	http://blogtruyen.com	|	-	|	-
-CentralDeMangas	|	http://centraldemangas.com.br	|	-	|	-
-~Centrum-Mangi_PL~	|	~http://centrum-mangi.pl~	|	Removed	|	-
-ChampionScans	|	http://reader.championscans.com	|	-	|	-
+8Muses | https://www.8muses.com | - | Missing in mangalist.ini
+AcademyVN | http://truyen.academyvn.com | - | -
+AcQQCom | http://ac.qq.com | Ok | -
+AnimeStory | http://www.anime-story.com | - | -
+AnimExtremist | http://www.animextremist.com | Ok | -
+AntisenseScans | http://antisensescans.com | Ok | -
+AsianHotties | http://tits.asianhotties.me | Not working | Missing in mangalist.ini<br/>To remove
+AtelierDuNoir | http://atelierdunoir.org | Ok | -
+Authrone | http://www.authrone.com | - | -
+Batoto | http://bato.to | Ok | Domain purchased by MangaWindow
+BlogTruyen | http://blogtruyen.com | - | -
+BunnysScans | http://bns.shounen-ai.net | Ok | -
+CanisMajorScans | http://cm-scans.shounen-ai.net | Ok | -
+CentralDeMangas | http://centraldemangas.inf.br | Ok | -
+ChampionScans | http://reader.championscans.com | Ok | -
 ChibiManga | http://www.cmreader.info | Ok | -
-Comic-XXX	|	http://comics-xxx.com	|	Not working	|	-
-Comico	|	http://www.comico.jp	|	Ok	|	-
-DangoOnlineNoFansub	|	http://lector.dangolinenofansub.com	|	-	|	-
-DejameProbar	|	http://dejameprobar.es	|	-	|	-
-~DM5~	|	~http://www.dm5.com~	|	Removed	|	-
-DokiFansubs	|	https://kobato.hologfx.com	|	Ok	|	-
-Doujin-Moe	|	http://www.doujin-moe.us	|	-	|	-
-Dynasty-Scans	|	http://dynasty-scans.com	|	-	|	-
-E-Hentai	|	https://e-hentai.org 	|	-	|	-
-EatManga	|	http://eatmanga.me	|	Not working	|	-
-EGScans	|	http://read.egscans.com	|	Ok	|	-
-~ESMangaHere~	|	~http://es.mangahere.co~	|	Removed	|	-
-ExHentai	|	http://exhentai.org  	|	-	|	-
-~ExtremeMangas~	|	~http://www.extrememangas.com~	|	Removed	|	-
-EyeOnManga	|	http://www.eyeonmanga.com	|	404	|	-
-FallenAngelsScans	|	http://manga.fascans.com	|	-	|	-
-FreeAdultComix	|	http://freeadultcomix.com	|	-	|	-
-FunManga	|	http://funmanga.com	|	-	|	-
-GameofScanlation	|	https://gameofscanlation.moe	|	-	|	-
-GManga	|	http://gmanga.me	|	-	|	-
-GoManga	|	http://gomanga.co	|	-	|	-
-GoodManga	|	http://www.goodmanga.net	|	-	|	-
-Hakihome	|	http://hakihome.com	|	-	|	-
-HelveticaScans	|	http://helveticascans.com	|	-	|	-
-Hentai2Read	|	http://hentai2read.com	|	-	|	-
-HentaiCafe	|	https://hentai.cafe	|	-	|	-
-HentaiChanRU	|	http://hentai-chan.me/	|	-	|	-
+Comic-XXX | http://comics-xxx.com | Not working | -
+Comico | http://www.comico.jp | Ok | -
+ComicVn | http://comicvn.net | - | -
+CoYuHi | http://www.universoyuri.com/ | Ok | -
+DangoOnlineNoFansub | http://lector.dangolinenofansub.com | - | -
+DarkSkyScan | http://darkskyprojects.org | - | -
+DeathTollScans | https://reader.deathtollscans.net | - | -
+DejameProbar | http://dejameprobar.es | - | -
+DesuMe | https://desu.me | - | -
+DigitalTeam | http://digitalteamreader.netsons.org | - | -
+DigitalTeamAltervista | http://digitalteam1.altervista.org | - | -
+DokiFansubs | https://kobato.hologfx.com | Ok | -
+Doujin-Moe | http://www.doujin-moe.us | - | -
+DynastyScans | https://dynasty-scans.com | - | -
+E-Hentai | https://e-hentai.org  | - | -
+EatManga | http://eatmanga.me | Not working | -
+EGScans | http://read.egscans.com | Ok | -
+EvilFlowers | http://reader.evilflowers.com | - | -
+ExHentai | http://exhentai.org   | - | -
+EyeOnManga | http://www.eyeonmanga.com | 404 | -
+FallenAngelsScans | http://manga.fascans.com | - | -
+ForgottenScans | http://reader.fos-scans.com | - | -
+FreeAdultComix | http://freeadultcomix.com | - | -
+FujoshiBitches | http://fujoshibitches.shounen-ai.net | - | -
+FunManga | http://www.funmanga.com | - | -
+GameofScanlation | https://gameofscanlation.moe | - | -
+GManga | http://gmanga.me | - | -
+GodsRealmScan | https://godsrealmscan.com | - | -
+GoManga | http://gomanga.co | - | -
+GoodManga | http://www.goodmanga.net | - | -
+Hakihome | http://hakihome.com | - | -
+HatigarmScans | http://hatigarmscans.eu | - | -
+HeavenManga | http://heavenmanga.site | - | -
+HelveticaScans | http://helveticascans.com | - | -
+Hentai2Read | https://hentai2read.com | - | -
+HentaiCafe | https://hentai.cafe | - | -
+HentaiChanRU | http://hentai-chan.me | - | -
+HentaiFox | https://hentaifox.com | - | -
 HentaiHere | https://hentaihere.com | Ok | -
-HentaiFox	|	https://hentaifox.com	|	-	|	-
-HentaiRead	|	http://hentairead.com	|	-	|	-
-HeyManga	|	https://www.heymanga.me	|	Not working	|	-
-HitomiLa	|	https://hitomi.la	|	-	|	-
-HoshinoFansub	|	http://manga.animefrontline.com	|	-	|	-
+HentaiRead | http://hentairead.com | - | -
+HeyManga | https://www.heymanga.me | Not working | -
+HitomiLa | https://hitomi.la | - | -
+HoshikuzuuScans | http://hoshiscans.shounen-ai.net | - | -
+HoshinoFansub | http://manga.animefrontline.com | - | -
 HotChocolateScans | http://hotchocolatescans.com | Ok | -
-~I-Komik~	|	~http://www.i-komik.com~	|	Removed	|	-
-~imanhua~	|	~http://www.imanhua.com~	|	Removed	|	-
-Jaiminisbox	|	https://jaiminisbox.com	|	Ok	|	-
-~Japan-Shin~	|	~http://www.japan-shin.com~	|	Removed	|	-
-Japscan	|	http://www.japscan.com	|	-	|	-
-KireiCake	|	https://reader.kireicake.com	|	-	|	-
+IdkScans | http://reader.idkscans.com | - | -
+IlluminatiManga | http://reader.manga-download.org | - | -
+Imgur | https://imgur.com | - | -
+Jaiminisbox | https://jaiminisbox.com | Ok | -
+Japscan | http://www.japscan.cc | - | -
+Japscan | http://www.japscan.com | - | -
+JokerFansub | http://reader.jokerfansub.com | - | -
+KireiCake | https://reader.kireicake.com | - | -
 KirishimaFansub | http://lector.kirishimafansub.com | Ok | -
-KissManga	|	http://kissmanga.com 	|	-	|	-
-~KivManga~	|	~http://www.kivmanga.com~	|	Removed	|	-
-Komikid	|	http://www.komikid.com	|	-	|	-
-KuManga	|	http://www.kumanga.com	|	-	|	-
-~Lecture-En-Ligne~	|	~http://www.lecture-en-ligne.com~	|	Removed	|	-
-LeoManga	|	http://leomanga.com	|	-	|	-
+KissManga | http://kissmanga.com  | - | -
+KomikCast | https://komikcast.com | - | -
+Komikid | http://www.komikid.com | - | -
+KomikStation | http://www.komikstation.com | - | -
+KuManga | http://www.kumanga.com | - | -
+LeitorNet | https://leitor.net | - | -
+LeoManga | http://leomanga.com | - | -
 LetItGoScans | http://reader.letitgo.scans.today | Ok | -
-LHTranslation	|	http://lhtranslation.com	|	Ok	|	Some chapters are not available for online reading
 Lhscans | http://lhscans.com | Ok | -
-Luscious	|	https://luscious.net	|	-	|	-
-Madokami	|	https://manga.madokami.al	|	-	|	-
-~Manga-Lib_PL~	|	~http://www.manga-lib.pl/index.php~	|	Removed	|	-
-Manga-Tr	|	http://manga-tr.com	|	-	|	-
-MangaAe	|	https://www.manga.ae	|	- |	-
-~MangaAr~	|	~http://manga-ar.net~	|	Removed	|	-
-~MangaAt~	|	~http://www.mangaat.com~	|	Removed	|	-
-MangaBackup	|	http://mangabackup.com	|	Not working	|	-
-MangaBoom	|	http://www.mangaboom.com	|	-	|	-
-Mangacan	|	http://www.mangacanblog.com	|	-	|	-
-MangaChanRU	|	http://mangachan.me	|	-	|	-
-MangaCool	|	http://mangacool.se	|	Not working	|	-
-MangaCow	|	http://mngcow.co	|	-	|	-
-MangaDenizi	|	http://www.mangadenizi.com	|	-	|	-
-MangaDeep	|	http://www.mangadeep.com	|	Ok	|	-
-MangaDesu	|	http://mangadesu.net/	|	-	|	-
-Mangadex	|	https://mangadex.com	|	Ok	|	-
-MangaDoor	|	http://mangadoor.com	|	-	|	-
-MangaEden	|	http://www.mangaeden.com	|	-	|	-
-MangaEden_IT	|	http://www.mangaeden.com	|	-	|	-
-Mangaf	|	http://mangaf.co/	|	-	|	-
-MangaFox	|	http://fanfox.net	|	-	|	Not working in some countries
-MangaGo	|	http://www.mangago.me	|	Broken	|	-
-MangaHere	|	http://www.mangahere.cc	|	-	|	-
-MangaHome	|	http://www.mangahome.com	|	-	|	-
-MangaHost	|	http://br.mangahost.com	|	-	|	-
-MangaHubRU	|	https://mangahub.ru	|	-	|	-
-~MangaIce~	|	~http://www.mangaice.com~	|	Removed	|	-> http://www.mangadeep.com
-MangaID	|	http://mangaid.co	|	-	|	-
-MangaIndo	|	http://mangaindo.web.id	|	-	|	-
-MangaInn	|	http://www.mangainn.net	|	-	|	-
+Lhscans | http://rawlh.com | - | -
+LHTranslation | http://lhtranslation.net | Ok | Some chapters are not available for online reading
+LoliVault | https://lolivault.net | - | -
+Luscious | https://luscious.net | - | -
+Madokami | https://manga.madokami.al | - | -
+Maigo | https://maigo.us | - | -
+Manga-Tr | http://manga-tr.com | - | -
+Manga99 | http://www.manga99.com | - | -
+MangaAe | https://www.manga.ae | - | -
+MangaAll | http://mangaall.com | - | -
+MangaBackup | http://mangabackup.com | Not working | -
+MangaBB | http://mangabb.co | - | -
+MangaBoom | http://www.mangaboom.com | - | -
+Mangacan | http://www.mangacanblog.com | - | -
+MangaChanRU | http://mangachan.me | - | -
+MangaCool | http://mangacool.se | Not working | -
+MangaCow | http://mngcow.co | - | -
+MangaDeep | http://www.mangadeep.com | Ok | -
+MangaDenizi | http://www.mangadenizi.com | - | -
+MangaDesu | http://mangadesu.net | - | -
+Mangadex | https://mangadex.com | Ok | -
+MangaDex | https://mangadex.org | - | -
+MangaDoom | http://www.mngdoom.com | - | -
+MangaDoor | http://mangadoor.com | - | -
+MangaEden | http://www.mangaeden.com | - | -
+MangaEden_IT | http://www.mangaeden.com | - | -
+Mangaf | http://mangaf.co | - | -
+MangaForest | http://mangaforest.com | - | -
+MangaFox | http://fanfox.net | Ok | -
+MangaFoxCom | https://manga-fox.com | - | -
+MangaFoxFun | https://mangafox.fun | - | -
+MangaFreak | http://www.mangafreak.net | - | -
+MangaGo | http://www.mangago.me | Broken | -
+MangaHere | http://www.mangahere.cc | - | -
+MangaHereFun | https://mangahere.onl | - | -
+MangaHome | http://www.mangahome.com | - | -
+MangaHost | http://br.mangahost.com | - | -
+MangaHubIO | https://mangahub.io | - | -
+MangaHubRU | https://mangahub.ru | - | -
+MangaichiScan | http://mangaichiscans.mokkori.fr | - | -
+MangaID | http://mangaid.co | - | -
+MangaIndo | http://mangaindo.web.id | - | -
+MangaInn | http://www.mangainn.net | - | -
+MangajinNoFansub | https://www.mangajinnofansub.com | - | -
 Mangakakalot | http://mangakakalot.com | Ok | = Manganelo
-MangaKita	|	http://www.mangakita.net	|	-	|	-
-MangaKu	|	http://mangaku.web.id	|	-	|	-
-MangaLife	|	http://mangalife.us	|	-	|	-
+MangaKakalotFun | https://mangakakalot.fun | - | -
+MangaKid | http://mangakid.net | - | -
+MangaKita | http://www.mangakita.net | - | -
+MangaKu | http://mangaku.web.id | - | -
+MangaLib | https://mangalib.me | - | -
+MangaLife | http://mangalife.us | - | -
 Manganelo | http://manganelo.com | Ok | -
-MangaOku	|	http://www.mangaoku.net	|	-	|	-
-MangaOnlineBR	|	http://mangaonline.com.br	|	-	|	-
-MangaOnlineTo	|	http://mangaon.net	|	Ok	|	-
-Mangaor	|	http://mangaor.com	|	Not working	|	Missing in mangalist.ini
-MangaPanda	|	http://www.mangapanda.com	|	-	|	-
-MangaPark	|	http://mangapark.me	|	-	|	-
-MangaReader	|	http://www.mangareader.net	|	-	|	-
-MangaREADER_POR	|	http://www.mangareader.com.br	|	Not working	|	-
-MangaRock	|	https://mangarock.com	|	Ok	|	-
-MangaSail	|	http://www.mangasail.com	|	-	|	-
-MangaSaurus	|	http://mangasaurus.com	|	-	|	-
-MangaSee	|	http://mangaseeonline.us	|	-	|	-
-MangaShiro	|	http://mangashiro.net	|	-	|	-
-MangasPROJECT	|	http://mangaproject.xpg.uol.com.br	|  Not working	|	Missing in mangalist.ini
+MangaOku | http://www.mangaoku.net | - | -
+MangaOnlineBiz | https://manga-online.biz | - | -
+MangaOnlineBR | http://mangaonline.com.br | - | -
+MangaOnlineTo | http://mangaon.net | Ok | -
+MangaOnlineToday | http://www.mangaonline.today | - | -
+Mangaor | http://mangaor.com | Not working | Missing in mangalist.ini
+MangaPanda | http://www.mangapanda.com | - | -
+MangaPark | http://mangapark.me | - | -
+MangaRawOnline | http://mangaraw.online | - | -
+MangaReader | http://www.mangareader.net | - | -
+MangaReaderSite | https://mangareader.site | - | -
+MangaRock | https://mangarock.com | Ok | -
+MangaRussia | http://www.mangarussia.com | - | -
+MangaSail | http://www.mangasail.com | - | -
+MangaSaurus | http://mangasaurus.com | - | -
+MangaSee | http://mangaseeonline.us | - | -
 MangaSh | https://manga.sh | - | No manga list
-~MangaSpy~	|	~http://www.mangaspy.com~	|	Removed	|	-> http://www.mangadeep.com
-MangaStream	|	http://mangastream.com	|	-	|	-> https://readms.com
-MangaStreamTo	|	http://www.mangastream.to	|	Not working	|	-
-MangaTail	|	http://www.mangatail.com	|	-	|	-
-MangaTown	|	http://www.mangatown.com	|	-	|	-
-MangaTraders	|	http://mangatraders.biz	|	Closed	|	-
-MangaTube	|	https://manga-tube.me	|	Ok	|	-
+MangaShiro | http://mangashiro.net | - | -
+MangaStream | https://readms.net | - | -
+MangaStreamTo | http://www.mangastream.to | Not working | -
+Mangasupa | http://mangasupa.com | - | -
+MangaTail | https://www.mangatail.me | - | -
+MangaTown | http://www.mangatown.com | - | -
+MangaTrue | http://mangatrue.com | - | -
+MangaTube | https://manga-tube.me | Ok | -
+MangaVadisi | http://manga-v2.mangavadisi.org/ | - | -
 Mangavy | https://mangavy.com | Ok | -
 MangaWindow | https://mangawindow.net | Ok | Incredible number of duplicates
-~MangaWorksFansub~	|	~http://lector.mangaworksfansub.net~	|	Removed	|	-
-MangaZuki	|	https://mangazuki.co	|	Ok	|	-
-MangaZukiRaws  |  https://raws.mangazuki.co  | Ok |  -
+MangaZuki | https://mangazuki.co | Ok | -
+MangaZukiRaws | https://raws.mangazuki.co  | Ok |  -
+ManHuaGui | http://www.manhuagui.com | - | -
+ManHuaTai | http://www.manhuatai.com | - | -
+ManhuaTr | http://manhua-tr.com | - | -
 ManhwaCo | https://manhwa.co | Ok | -
-~MasterPieceScans~	|	~http://reader.manga2me.net~	|	Removed	|	-
-~MeinManga~	|	~http://www.meinmanga.com~	|	Removed	|	-
-MenudoFansub	|	http://www.menu-fansub.com	|	Not working	|	-
+MenudoFansub | http://www.menudo-fansub.com | - | -
 MerakiScans | http://merakiscans.com | Ok | -
-MintMangaRU	|	http://mintmanga.com	|	-	|	-
-MyMangaMe	|	http://mymanga.me	|	Not working	|	-
-MyReadingManga	|	https://myreadingmanga.info	|	-	|	-
-NeoProjectScan	|	http://npscan.mangaea.net	|	-	|	-
+MintMangaRU | http://mintmanga.com | - | -
+MyMangaIO | http://www.mymanga.io | - | -
+MyMangaMe | http://mymanga.me | Not working | -
+MyReadingManga | https://myreadingmanga.info | - | -
+NeoProjectScan | http://npscan.mangaea.net | - | -
 NeuManga | http://neumanga.tv | Ok | -
-NewType	|	https://comic.webnewtype.com	|	-	|	-
+NewType | https://comic.webnewtype.com | - | -
+NHentai | https://nhentai.net | - | -
+Nightow | http://nightow.net | - | -
+NineManga | http://www.ninemanga.com | - | -
+NineMangaBR | http://br.ninemanga.com | - | -
+NineMangaDE | http://de.ninemanga.com | - | -
+NineMangaES | http://es.ninemanga.com | - | -
+NineMangaIT | http://it.ninemanga.com | - | -
+NineMangaRU | http://ru.ninemanga.com | - | -
 NoraNoFansub | https://www.noranofansub.com | Ok | -
-NHentai	|	http://nhentai.net	|	-	|	-
-NineManga	|	http://www.ninemanga.com	|	-	|	-
-NineMangaBR	|	http://br.ninemanga.com	|	-	|	-
-NineMangaDE	|	http://de.ninemanga.com	|	-	|	-
-NineMangaES	|	http://es.ninemanga.com	|	-	|	-
-NineMangaIT	|	http://it.ninemanga.com	|	-	|	-
-NineMangaRU	|	http://ru.ninemanga.com	|	-	|	-
-OneManga	|	http://www.onemanga2.com	|	Not working	|	-
-OneTimeScans	|	http://otscans.com	|	-	|	-
-~OurManga~	|	~http://www.ourmanga.com~	|	Removed	|	-
-PecintaKomik	|	http://www.pecintakomik.com	|	-	|	-
-PervEden	|	http://www.perveden.com	|	-	|	-
-PervEden_IT	|	http://www.perveden.com	|	-	|	-
-PornComix	|	http://www.porncomix.info	|	-	|	-
-PowerManga	|	http://read.powermanga.org	|	-	|	-
-PsychoPlay  |  https://psychoplay.co  |  Ok  |
-Pururin	|	http://pururin.io	|	Ok	|	Need to update DB
-Puzzmos	|	http://puzzmos.com	|	-	|	-
-Pzykosis666HFansub	|	http://pzykosis666hfansub.com	|	-	|	-
-~R15TeamScanlation~	|	~http://www.r15team.com~ |	Removed	|	-
+NozominoFansub | https://nozominofansub.com | - | -
+OneManga | http://www.onemanga2.com | Not working | -
+OneTimeScans | http://otscans.com | - | -
+PatyScans | http://lector.patyscans.com | - | -
+PecintaKomik | http://www.pecintakomik.com | - | -
+PervEden | http://www.perveden.com | - | -
+PervEden_IT | http://www.perveden.com | - | -
+PhoenixSerenade | https://reader.serenade.moe | - | -
+PornComix | http://www.porncomix.info | - | -
+PowerManga | http://read.powermanga.org | - | -
+PsychoPlay | https://psychoplay.co  |  Ok  |
+Pururin | http://pururin.io | Ok | Need to update DB
+Puzzmos | http://puzzmos.com | - | -
+Pzykosis666HFansub | http://pzykosis666hfansub.com | - | -
 RavensScans | http://ravens-scans.com | Ok | -
-RawSenManga	|	http://raw.senmanga.com	|	-	|	-
-ReadComicOnline	|	http://readcomiconline.to	|	-	|	-
-ReadComics	|	http://readcomics.tv	|	Not working	|	-
-ReadHentaiManga	|	http://readhentaimanga.com	|	-	|	-
-ReadMangaRU	|	http://readmanga.me	|	-	|	-
-ReadMangaToday	|	https://www.readmng.com	|	-	|	-
-S2Scans	|	http://reader.s2smanga.com	|	Ok	|	-
-SantosScan	|	http://santosfansub.com	|	-	|	-
-ScanManga	|	http://www.scan-manga.com	|	-	|	-
+Rawdevart | https://rawdevart.com | - | -
+RawMangaUpdate | http://rawmangaupdate.com | - | -
+RawSenManga | http://raw.senmanga.com | - | -
+ReadComicOnline | http://readcomiconline.to | - | -
+ReadComics | http://readcomics.tv | Not working | -
+ReadHentaiManga | http://readhentaimanga.com | - | -
+ReadMangaEU | http://www.readmanga.eu | - | -
+ReadMangaRU | http://readmanga.me | - | -
+ReadMangaToday | https://www.readmng.com | - | -
+Riceballicious | http://riceballicious.info | - | -
+Rocaca | http://www.rocaca.com | - | -
+RoseliaScanlations | http://reader.roseliascans.com | - | -
+S2Scans | https://reader.s2smanga.com | Ok | -
+SaikoScans | http://saikoscans.ml | - | -
+SantosScan | http://santosfansub.com | - | -
+ScanManga | http://www.scan-manga.com | - | -
 SeaOtterScans | https://reader.seaotterscans.com | Ok | need to update db
-Seemh	|	http://www.seemh.com	|	-	|	Missing in mangalist.ini<br/>-> http://www.manhuagui.com/
-SeinagiAdultoFansub	|	http://adulto.seinagi.org	|	-	|	-
-SeinagiFansub	|	http://seinagi.org	|	-	|	-
-SekaiManga	|	http://www.sekaimanga.net	|	-	|	-
+Seemh | http://www.seemh.com | - | Missing in mangalist.ini<br/>-> http://www.manhuagui.com/
+SeinagiAdultoFansub | https://adulto.seinagi.org | - | -
+SeinagiFansub | https://seinagi.org | - | -
+SekaiManga | http://www.sekaimanga.net | - | -
 SelfMangaRU | http://selfmanga.ru | Ok | -
-SenManga	|	http://www.senmanga.com	|	-	|	-
-SenseScans	|	http://reader.sensescans.com	|	-	|	-
-Shogakukan	|	https://shogakukan.tameshiyo.me	|	-	|	Missing in mangalist.ini<br/>It's a store
-Shoujosense	|	http://reader.shoujosense.com	|	-	|	-
-SolitarioNoFansub	|	http://snf.mangaea.net	|	-	|	-
-~Starkana~	|	~http://starkana.jp~	|	Removed |	-
-Subapics	|	http://subapics.com	|	-	|	-
-SubManga	|	http://submanga.com	|	-	|	-
-SundayWebEvery	|	https://www.sunday-webry.com	|	-	|	-
-Taadd	|	http://www.taadd.com	|	-	|	-
-Tapas	|	https://tapas.io	|	Ok	|	-
-TonarinoYoungJump	|	http://www.tonarinoyj.jp	|	Broken	|	-
-TripleSevenScan	|	http://triplesevenscans.com	|	-	|	-
-~Truyen18~	|	~http://www.truyen18.org~	|	Removed | -
-TruyenTranhTuan	|	http://truyentranhtuan.com	|	-	|	-
-Tsumino	|	http://www.tsumino.com	|	-	|	-
-Tumangaonline	|	https://www.tumangaonline.com	|	Ok	|	-
-Turkcraft	|	http://turkcraft.com	|	-	|	Missing in mangalist.ini<br/>= http://www.mangaoku.net
-UnionMangas	|	http://unionmangas.net	|	-	|	-
-~UnixManga~	|	~http://unixmanga.co~	|	Removed	|	-
-VnSharing	|	http://truyen.vnsharing.net	|	Broken	|	http://truyen.vnsharing.site/
-Webtoons	|	http://www.webtoons.com	|	-	|	-
-WebtoonTr	|	http://webtoontr.com	|	-	|	-
-WhiteoutScans	|	http://reader.whiteoutscans.com	|	Ok	|	-
-WieManga	|	https://www.wiemanga.com	|	Ok	|	-
+SenManga | http://www.senmanga.com | - | -
+SenseScans | http://reader.sensescans.com | - | -
+Shakai | http://shakai.ru | - | -
+Shogakukan | https://shogakukan.tameshiyo.me | - | Missing in mangalist.ini<br/>It's a store
+Shoujosense | http://reader.shoujosense.com | - | -
+SilentSkyScans | http://reader.silentsky-scans.net | - | -
+SKSubs | http://sksubs.com | - | -
+SolitarioNoFansub | http://snf.mangaea.net | - | -
+SoManga | http://somangas.net | - | -
+Subapics | http://subapics.com | - | -
+SubManga | http://submanga.com | - | -
+SundayWebEvery | https://www.sunday-webry.com | - | -
+Taadd | http://www.taadd.com | - | -
+Tapas | https://tapas.io | Ok | -
+TapTrans | https://taptaptaptaptap.net | - | -
+TenManga | http://www.tenmanga.com | - | -
+TheCatScans | https://reader.thecatscans.com | - | -
+TonarinoYoungJump | https://tonarinoyj.jp | Ok | -
+TrashScanlations | https://trashscanlations.com | - | -
+TripleSevenScan | http://triplesevenscans.com | - | -
+TrueColorsScan | https://truecolorsscans.miocio.org | - | -
+TruyenTranhTuan | http://truyentranhtuan.com | - | -
+Tsumino | http://www.tsumino.com | - | -
+Tumangaonline | https://www.tumangaonline.com | Ok | -
+Turkcraft | http://turkcraft.com | - | Missing in mangalist.ini<br/>= http://www.mangaoku.net
+TwistedHelScans | http://www.twistedhelscans.com | - | -
+UnionMangas | http://unionmangas.cc | - | -
+VnSharing | http://truyen.vnsharing.site | - | -
+VortexScans | https://reader.vortex-scans.com | - | -
+Webtoons | http://www.webtoons.com | - | -
+WebtoonTr | http://webtoontr.com | - | -
+WhiteCloudPavilion | https://whitecloudpavilion.com | - | -
+WhiteoutScans | http://reader.whiteoutscans.com | Ok | -
+WieManga | https://www.wiemanga.com | Ok | -
 WorldThree | http://www.slide.world-three.org | Ok | -
+XAnimeSeduccion | http://xanime-seduccion.com | - | -
 YamiTenshiNoFansub | http://lector.ytnofan.com | Ok | -
-YaoiChanRU	|	http://yaoichan.me	|	-	|	-
-YoungAceUp	|	https://web-ace.jp/youngaceup	|	-	|	-
+YaoiChanRU | http://yaoichan.me | - | -
+YaoiIsLife | http://yaoislife.shounen-ai.net | - | -
+YoungAceUp | https://web-ace.jp/youngaceup | - | -
+Yuri-ism | https://www.yuri-ism.net | - | -
+ZeroScans | https://zeroscans.com | - | -
+~AnimeA~ | ~http://manga.animea.net~ | Removed | -
+~Centrum-Mangi_PL~ | ~http://centrum-mangi.pl~ | Removed | -
+~DM5~ | ~http://www.dm5.com~ | Removed | -
+~ESMangaHere~ | ~http://es.mangahere.co~ | Removed | -
+~ExtremeMangas~ | ~http://www.extrememangas.com~ | Removed | -
+~I-Komik~ | ~http://www.i-komik.com~ | Removed | -
+~imanhua~ | ~http://www.imanhua.com~ | Removed | -
+~Japan-Shin~ | ~http://www.japan-shin.com~ | Removed | -
+~KivManga~ | ~http://www.kivmanga.com~ | Removed | -
+~Lecture-En-Ligne~ | ~http://www.lecture-en-ligne.com~ | Removed | -
+~Manga-Lib_PL~ | ~http://www.manga-lib.pl/index.php~ | Removed | -
+~MangaAr~ | ~http://manga-ar.net~ | Removed | -
+~MangaAt~ | ~http://www.mangaat.com~ | Removed | -
+~MangaIce~ | ~http://www.mangaice.com~ | Removed | -> http://www.mangadeep.com
+~MangaREADER_POR~ | ~http://www.mangareader.com.br~ | Not working | Removed
+~MangaSpy~ | ~http://www.mangaspy.com~ | Removed | -> http://www.mangadeep.com
+~MangaTraders~ | ~http://mangatraders.biz~ | Closed | Removed
+~MangaWorksFansub~ | ~http://lector.mangaworksfansub.net~ | Removed | -
+~MasterPieceScans~ | ~http://reader.manga2me.net~ | Removed | -
+~MeinManga~ | ~http://www.meinmanga.com~ | Removed | -
+~OurManga~ | ~http://www.ourmanga.com~ | Removed | -
+~R15TeamScanlation~ | ~http://www.r15team.com~ | Removed | -
+~Starkana~ | ~http://starkana.jp~ | Removed | -
+~Truyen18~ | ~http://www.truyen18.org~ | Removed | -
+~UnixManga~ | ~http://unixmanga.co~ | Removed | -
