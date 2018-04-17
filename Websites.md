@@ -1,7 +1,7 @@
 Module |   URL |   Status  |   Comment
 ---|---|---|---
 8Muses | https://www.8muses.com | - | Missing in mangalist.ini
-AcademyVN | http://truyen.academyvn.com | - | -
+AcademyVN | http://hocvientruyentranh.com | - | -
 AcQQCom | http://ac.qq.com | Ok | -
 AnimeStory | http://www.anime-story.com | - | -
 AnimExtremist | http://www.animextremist.com | Ok | -
@@ -62,6 +62,7 @@ HoshikuzuuScans | http://hoshiscans.shounen-ai.net | - | -
 HoshinoFansub | http://manga.animefrontline.com | - | -
 HotChocolateScans | http://hotchocolatescans.com | Ok | -
 IdkScans | http://reader.idkscans.com | - | -
+InManga | https://inmanga.com | Ok | -
 IlluminatiManga | http://reader.manga-download.org | - | -
 Imgur | https://imgur.com | - | -
 Jaiminisbox | https://jaiminisbox.com | Ok | -
@@ -99,13 +100,12 @@ MangaCow | http://mngcow.co | - | -
 MangaDeep | http://www.mangadeep.com | Ok | -
 MangaDenizi | http://www.mangadenizi.com | - | -
 MangaDesu | http://mangadesu.net | - | -
-Mangadex | https://mangadex.com | Ok | -
 MangaDex | https://mangadex.org | - | -
 MangaDoom | http://www.mngdoom.com | - | -
 MangaDoor | http://mangadoor.com | - | -
 MangaEden | http://www.mangaeden.com | - | -
 MangaEden_IT | http://www.mangaeden.com | - | -
-Mangaf | http://mangaf.co | - | -
+Mangaf | https://mangaforall.com | - | -
 MangaForest | http://mangaforest.com | - | -
 MangaFox | http://fanfox.net | Ok | -
 MangaFoxCom | https://manga-fox.com | - | -
