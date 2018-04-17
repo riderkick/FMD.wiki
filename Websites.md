@@ -13,11 +13,12 @@ Batoto | http://bato.to | Ok | Domain purchased by MangaWindow
 BlogTruyen | http://blogtruyen.com | - | -
 BunnysScans | http://bns.shounen-ai.net | Ok | -
 CanisMajorScans | http://cm-scans.shounen-ai.net | Ok | -
-CentralDeMangas | http://centraldemangas.inf.br | Ok | -
+CentralDeMangas | http://cdmnet.com.br | Ok | -
 ChampionScans | http://reader.championscans.com | Ok | -
 ChibiManga | http://www.cmreader.info | Ok | -
 Comic-XXX | http://comics-xxx.com | Not working | -
 Comico | http://www.comico.jp | Ok | -
+ComicoCoID | http://www.comico.co.id | Ok | -
 ComicVn | http://comicvn.net | - | -
 CoYuHi | http://www.universoyuri.com/ | Ok | -
 DangoOnlineNoFansub | http://lector.dangolinenofansub.com | - | -
@@ -62,6 +63,7 @@ HoshikuzuuScans | http://hoshiscans.shounen-ai.net | - | -
 HoshinoFansub | http://manga.animefrontline.com | - | -
 HotChocolateScans | http://hotchocolatescans.com | Ok | -
 IdkScans | http://reader.idkscans.com | - | -
+IMangaScans | https://reader.imangascans.org | Ok | -
 InManga | https://inmanga.com | Ok | -
 IlluminatiManga | http://reader.manga-download.org | - | -
 Imgur | https://imgur.com | - | -
@@ -225,6 +227,7 @@ SenseScans | http://reader.sensescans.com | - | -
 Shakai | http://shakai.ru | - | -
 Shogakukan | https://shogakukan.tameshiyo.me | - | Missing in mangalist.ini<br/>It's a store
 Shoujosense | http://reader.shoujosense.com | - | -
+SiberOwl | http://siberowl.com | Ok | -
 SilentSkyScans | http://reader.silentsky-scans.net | - | -
 SKSubs | http://sksubs.com | - | -
 SolitarioNoFansub | http://snf.mangaea.net | - | -
