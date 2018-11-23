@@ -109,7 +109,7 @@ MangaEden | http://www.mangaeden.com | - | -
 MangaEden_IT | http://www.mangaeden.com | - | -
 Mangaf | https://mangaforall.com | - | -
 MangaForest | http://mangaforest.com | - | -
-MangaFox | http://fanfox.net | Ok | -
+MangaFox | http://fanfox.net | NO | -
 MangaFoxCom | https://manga-fox.com | - | -
 MangaFoxFun | https://mangafox.fun | - | -
 MangaFreak | http://www.mangafreak.net | - | -
