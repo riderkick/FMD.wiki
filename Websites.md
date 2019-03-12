@@ -32,7 +32,6 @@ DokiFansubs | https://kobato.hologfx.com | Ok | -
 Doujin-Moe | http://www.doujin-moe.us | - | -
 DynastyScans | https://dynasty-scans.com | - | -
 E-Hentai | https://e-hentai.org  | - | -
-EatManga | http://eatmanga.me | Not working | -
 EGScans | http://read.egscans.com | Ok | -
 EvilFlowers | http://reader.evilflowers.com | - | -
 ExHentai | http://exhentai.org   | - | -
@@ -290,3 +289,4 @@ ZeroScans | https://zeroscans.com | - | -
 ~Starkana~ | ~http://starkana.jp~ | Removed | -
 ~Truyen18~ | ~http://www.truyen18.org~ | Removed | -
 ~UnixManga~ | ~http://unixmanga.co~ | Removed | -
+~EatManga~ | ~http://eatmanga.me~ | Removed | -
