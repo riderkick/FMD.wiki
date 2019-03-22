@@ -1,16 +1,34 @@
-## Cannot download from KissManga
+## Cannot download from Mangadex/KissManga
 
-Try to disable **Use Google DCP** option (Options -> Websites -> Options tab). _Sometimes enabling when disabled might work._
+For Kissmanga, try to disable **Use Google DCP** option (Options -> Websites -> Options tab). _Sometimes enabling when disabled might work._
 
-Also, check if Encryption keys have changed:
-1.    Open kissmanga.com -> Open a manga chapter's first page.
-2.    Right click -> inspect element -> choose "console"
-3.    Type **chko** and hit enter. Copy and paste what has returned from that code to a blank text file. For example "mshsdf832nsdbash20asdm".
-4.    Now type **CryptoJS.enc.Hex.stringify(iv)** and hit enter. Copy and paste what has returned from that code to a blank text file. For example "a5e8e2e9c2721be0a84ad660c472c1f3"
-5.    Open FMD -> Go to "Settings -> Websites -> Options" tab. Paste those codes to **Key** and **Initialization Vector**.
-6.    Save.
-7.    Restart FMD.
-8.    Check again.
+_A special thanks to [@japzone1](https://github.com/japzone1), for sharing this workaround with us in [here](https://github.com/riderkick/FMD/issues/1699#issuecomment-474183523):_
+> 1. Go to MangaDex or Kissmanga, pass the captcha, and log into your user account for Mangadex, for Kissmanga, open a chapter.
+> 2. Open your browser's developer tools, go to the Networking tab, refresh the age, then select a random item that appears in the list
+> 3. Under "Headers", copy the text that comes after "User-Agent:", go to FMD --> Options --> Sites --> Advanced --> MangaDex/Kissmanga, then paste the text next to "UserAgent"
+> 4. Go back to the browser and go to the "Cookies" tab next to "Headers" from before, now copy each cookie into FMD, next to "Cookies", in this format:
+
+>  - Mangadex : ``_cfduid=XXXXXXXXXXXXXXXXXXXXX; cf_clearance=XXXXXXXXXXXXXXXXXXX; mangadex=XXXXXXXXXXXXXXXXXXXXXXXXXX; mangadex_rememberme_token=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX; mangadex_session=XXXXXXXXXXXXXXXXXXXXXXXXX`` 
+>  - Kissmanga : ``__cfduid=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX; cf_clearance=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX; idtz=XXXXXXXXXXXXXXXXXXX``
+
+> 5. Now in FMD set "Enabled" to True, and set all the "Max-" and "UpdateList-" options to `1`.
+> 6. Now refresh your Favorites to see if it works.
+> PS: These instructions were made using Firefox. Location of some info might be different in your browser.
+
+**The Kissmanga workaround below might not work nowadays, if the above one isn't working, try below.**
+
+> Also, check if Encryption keys have changed:
+> 1.    Open kissmanga.com -> Open a manga chapter's first page.
+> 2.    Right click -> inspect element -> choose "console"
+> 3.    Type **chko** and hit enter. Copy and paste what has returned from that code to a blank text file. For example "mshsdf832nsdbash20asdm".
+> 4.    Now type **CryptoJS.enc.Hex.stringify(iv)** and hit enter. Copy and paste what has returned from that code to a blank text file. For example "a5e8e2e9c2721be0a84ad660c472c1f3"
+> 5.    Open FMD -> Go to "Settings -> Websites -> Options" tab. Paste those codes to **Key** and **Initialization Vector**.
+> 6.    Save.
+> 7.    Restart FMD.
+> 8.    Check again.
+
+
+
 
 ## FMD loads only a few pages and then stops / FMD skips pages (MangaHere, MangaFox)
 
