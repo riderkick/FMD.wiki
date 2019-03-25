@@ -1,0 +1,1 @@
+This is a stub right now, but I will write a tutorial here very soon on how to get the FMD project up-and-running with the Lazarus IDE. It's one thing to learn Pascal/Delphi, but the project structure in itself is already pretty much work to understand the logic behind it.
