@@ -1,21 +1,23 @@
-## Cannot download from Mangadex/KissManga
+## Cannot download from a certain site
 
-For Kissmanga, try to disable **Use Google DCP** option (Options -> Websites -> Options tab). 
+- **It seems, there are a lot of sites started using CloudFlare. Since FMD isn't actively developed nowadays, there is a workaround you can use, for now. First, check the site if it is using CloudFlare (you will see a notification screen).**
 
 _Redo this method every now and then, because cookies expire. If this is not working, it means you have to do this from the start. A special thanks to [@japzone1](https://github.com/japzone1), for sharing this workaround with us in [here](https://github.com/riderkick/FMD/issues/1699#issuecomment-474183523):_
-> 1. Go to MangaDex or Kissmanga, pass the captcha, and log into your user account for Mangadex, for Kissmanga, open a chapter.
-> 2. Open your browser's developer tools, go to the Networking tab, refresh the age, then select a random item that appears in the list
-> 3. Under "Headers", copy the text that comes after "User-Agent:", go to FMD --> Options --> Sites --> Advanced --> MangaDex/Kissmanga, then paste the text next to "UserAgent"
-> 4. Go back to the browser and go to the "Cookies" tab next to "Headers" from before, now copy each cookie into FMD, next to "Cookies", in this format (as one line):
+
+> 1. For Kissmanga, try to disable **Use Google DCP** option (Options -> Websites -> Options tab). 
+> 2. Go to site (MangaDex, Kissmanga or something else), pass the captcha, and log into your user account for Mangadex. For Kissmanga etc, open a chapter.
+> 3. Open your browser's developer tools, go to the Networking tab, refresh the page, then select a random item that appears in the list.
+> 4. Under "Headers", copy the text that comes after "User-Agent:", go to FMD --> Options --> Sites --> Advanced --> MangaDex/Kissmanga/site, then paste the text next to "UserAgent"
+> 5. Go back to the browser and go to the "Cookies" tab next to "Headers" from before, now copy each cookie into FMD, next to "Cookies", in this format (as one line):
 
 >  - Mangadex : ``__cfduid=XXXXXXXXXXXXXXXXXXXXX; cf_clearance=XXXXXXXXXXXXXXXXXXX; mangadex=XXXXXXXXXXXXXXXXXXXXXXXXXX; mangadex_rememberme_token=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX; mangadex_session=XXXXXXXXXXXXXXXXXXXXXXXXX`` 
 >  - Kissmanga : ``__cfduid=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX; cf_clearance=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX; idtz=XXXXXXXXXXXXXXXXXXX``
 
-> 5. Now in FMD set "Enabled" to True, and set all the "Max-" and "UpdateList-" options to `1`.
-> 6. Now refresh your Favorites (or restart FMD) to see if it works.
+> 6. Now in FMD set "Enabled" to True, and set all the "Max-" and "UpdateList-" options to `1`. Leave "UpdateListDirectoryPageNumber" empty (but if you know it, you can add it though).
+> 7. Now refresh your Favorites (or restart FMD) to see if it works.
 > PS: These instructions were made using Firefox. Location of some info might be different in your browser.
 
-**The Kissmanga workaround below might not work nowadays, if the above one isn't working, try below.**
+- **The Kissmanga workaround below might not work nowadays, if the above one isn't working, try below.**
 
 > Also, check if Encryption keys have changed:
 > 1.    Open kissmanga.com -> Open a manga chapter's first page.
